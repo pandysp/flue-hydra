@@ -1,5 +1,7 @@
 # flue-hydra
 
+> **Deprecated.** 0.1.x is for Flue 2. Flue 3 support is coming in [pi-hydra](https://github.com/pandysp/pi-hydra). <!-- pi da09a258, 2026-12-08 -->
+
 [Flue](https://flueframework.com/) agents can be reviewed by the same heads as pi. When an agent
 is about to finish a response, each head checks it. A finding the agent must act on is added to
 the response, so the agent corrects itself before anyone reads its answer.
